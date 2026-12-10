@@ -1,0 +1,5 @@
+n,updates,repeats,full_copy_median_ms,path_copy_median_ms,full_copy_entries_copied,path_copy_nodes_allocated,versions,correctness
+100,100,7,1.111,0.188,10000,700,101,PASS
+1000,100,7,2.851,0.082,100000,1000,101,PASS
+5000,100,7,15.974,0.06,500000,1200,101,PASS
+10000,100,7,53.961,0.06,1000000,1300,101,PASS

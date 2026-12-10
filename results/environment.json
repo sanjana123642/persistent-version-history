@@ -1,0 +1,7 @@
+{
+  "javac_returncode": 0,
+  "test_returncode": 0,
+  "main_returncode": 0,
+  "benchmark_returncode": 0,
+  "java_version": "openjdk version \"21.0.12.1\" 2026-08-18\nOpenJDK Runtime Environment (build 21.0.12.1+1-1-deb13u1-Debian)\nOpenJDK 64-Bit Server VM (build 21.0.12.1+1-1-deb13u1-Debian, mixed mode, sharing)"
+}

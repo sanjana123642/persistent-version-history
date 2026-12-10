@@ -1,0 +1,7 @@
+PASS: empty configuration
+PASS: first insertion
+PASS: 1000 randomized branching updates vs independent TreeMap oracle
+PASS: all historical versions checked
+PASS: AVL ordering, height and balance invariants
+PASS: invalid parent and missing-key cases
+ALL TESTS PASSED
